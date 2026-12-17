@@ -1,0 +1,5 @@
+riscv-interpreter-task/
+
+build*/
+compile_commands.json
+*.log
